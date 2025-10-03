@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - User</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <header class="bg-primary text-white p-2">
+        <h2>User Site</h2>
+        <nav>
+            <a asp-controller="Home" asp-action="Index">Trang chủ</a> |
+            <a asp-controller="Account" asp-action="Login">Đăng nhập</a>
+        </nav>
+    </header>
+
+    <main class="container mt-3">
+        @RenderBody()
+    </main>
+
+    <footer class="bg-dark text-white text-center p-2">
+        &copy; @DateTime.Now.Year - User Layout
+    </footer>
+</body>
+</html>
